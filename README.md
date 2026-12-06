@@ -12,6 +12,8 @@ Live webcam / image / video skin analysis with 6 models, dashboard, PDF reports 
 
 If `skin_signals_best.pt` fails to load, run `python inspect_models.py` and check what it prints.
 
+For Streamlit Community Cloud, `packages.txt` installs the system libraries required by OpenCV.
+
 ## Pipeline
 face parsing (skin mask, zones) -> acne ONNX + skin_signals + H5 classifier + skin-type ViT
 -> MobileSAM segments inside every bounding box -> pixel metrics (redness, spots, pores, texture, lines, shine)
