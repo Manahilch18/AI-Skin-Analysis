@@ -3,3 +3,11 @@ headless = true
 enableCORS = false
 enableXsrfProtection = true
 maxUploadSize = 10
+
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#151B26"
+textColor = "#F1F5F9"
+font = "sans serif"
