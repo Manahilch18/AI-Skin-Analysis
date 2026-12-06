@@ -5,9 +5,53 @@ enableXsrfProtection = true
 maxUploadSize = 10
 
 [theme]
-base = "dark"
+font = "sans serif"
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+chartCategoricalColors = ["#3B82F6", "#22C55E", "#F59E0B", "#8B5CF6", "#14B8A6", "#EC4899"]
+
+[theme.light]
+primaryColor = "#2563EB"
+backgroundColor = "#F5F8FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E5EAF2"
+dataframeBorderColor = "#E5EAF2"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"
+linkColor = "#2563EB"
+
+[theme.light.sidebar]
+primaryColor = "#2563EB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+borderColor = "#E5EAF2"
+
+[theme.dark]
 primaryColor = "#3B82F6"
 backgroundColor = "#0E1117"
-secondaryBackgroundColor = "#151B26"
+secondaryBackgroundColor = "#1C2431"
 textColor = "#F1F5F9"
-font = "sans serif"
+borderColor = "#303B4B"
+dataframeBorderColor = "#303B4B"
+dataframeHeaderBackgroundColor = "#222D3D"
+codeBackgroundColor = "#151B26"
+codeTextColor = "#E2E8F0"
+linkColor = "#60A5FA"
+redColor = "#EF4444"
+orangeColor = "#F59E0B"
+yellowColor = "#FBBF24"
+greenColor = "#22C55E"
+blueColor = "#3B82F6"
+violetColor = "#8B5CF6"
+grayColor = "#8290A5"
+
+[theme.dark.sidebar]
+primaryColor = "#3B82F6"
+backgroundColor = "#151B26"
+secondaryBackgroundColor = "#202938"
+textColor = "#F1F5F9"
+borderColor = "#303B4B"
