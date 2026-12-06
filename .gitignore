@@ -1,0 +1,28 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# User generated skin scans, reports, and history database
+reports/*
+!reports/.gitkeep
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Training datasets and archives (not needed to run the app)
+datasets/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
