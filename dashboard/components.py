@@ -20,7 +20,8 @@ CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 html, body, [class*="css"], .stApp { font-family: 'Inter', sans-serif; }
-.stApp { background: #F5F8FC; }
+:root { color-scheme: light; }
+.stApp { background: #F5F8FC; color: #0F172A; }
 header[data-testid="stHeader"] { background: transparent; }
 .block-container { padding-top: 1.4rem; max-width: 1450px; }
 section[data-testid="stSidebar"] { background: #FFFFFF; border-right: 1px solid #E5EAF2; min-width: 270px !important; max-width: 270px !important; }
@@ -95,6 +96,51 @@ table.zt td { padding:9px 8px; border-bottom:1px solid #F1F5F9; color:#0F172A; }
 .empty { text-align:center; padding:60px 20px; color:#64748B; }
 .empty h3 { color:#0F172A; }
 .routine li { margin-bottom:6px; font-size:14px; color:#334155; }
+
+/* Streamlit's toolbar theme can change independently from the app CSS.
+   Match its actual theme attribute so custom cards and text stay readable. */
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="dark"] .stApp { background:#0B1220; color:#E5EAF2; }
+:root[data-theme="dark"] section[data-testid="stSidebar"] { background:#111827; border-color:#263244; }
+:root[data-theme="dark"] div[data-testid="stVerticalBlockBorderWrapper"] { background:#151F2E; border-color:#293548 !important; box-shadow:none; }
+:root[data-theme="dark"] .card-title,
+:root[data-theme="dark"] .page-title,
+:root[data-theme="dark"] .ring .num b,
+:root[data-theme="dark"] .tile-name,
+:root[data-theme="dark"] .concern .tx b,
+:root[data-theme="dark"] .product h4,
+:root[data-theme="dark"] .ptile .pv,
+:root[data-theme="dark"] table.zt td,
+:root[data-theme="dark"] .empty h3 { color:#F1F5F9; }
+:root[data-theme="dark"] .card-sub,
+:root[data-theme="dark"] .page-sub,
+:root[data-theme="dark"] .brand-tag,
+:root[data-theme="dark"] .ring .num span,
+:root[data-theme="dark"] .concern .tx div,
+:root[data-theme="dark"] .product p,
+:root[data-theme="dark"] .ptile .pk,
+:root[data-theme="dark"] table.zt th,
+:root[data-theme="dark"] .empty,
+:root[data-theme="dark"] .routine li { color:#AAB7C8; }
+:root[data-theme="dark"] .brand-name { color:#7AA7FF; }
+:root[data-theme="dark"] .score-tile,
+:root[data-theme="dark"] .ptile { background:#111B2A; border-color:#293548; }
+:root[data-theme="dark"] .summary,
+:root[data-theme="dark"] .insight,
+:root[data-theme="dark"] .note { background:#14243A; border-color:#29476B; color:#D6E4F5; }
+:root[data-theme="dark"] .summary .k,
+:root[data-theme="dark"] .summary .u,
+:root[data-theme="dark"] .legend { color:#AAB7C8; }
+:root[data-theme="dark"] .summary .v { color:#8BB4FF; }
+:root[data-theme="dark"] .bar { background:#293548; }
+:root[data-theme="dark"] table.zt td,
+:root[data-theme="dark"] table.zt th,
+:root[data-theme="dark"] .concern { border-color:#293548; }
+:root[data-theme="dark"] section[data-testid="stSidebar"] div[role="radiogroup"] > label:hover { background:#1F2B3D; }
+:root[data-theme="dark"] section[data-testid="stSidebar"] div[role="radiogroup"] > label:has(input:checked) { background:#1D355A; color:#A9C8FF; }
+:root[data-theme="dark"] [data-testid="stWidgetLabel"] p,
+:root[data-theme="dark"] [data-testid="stMarkdownContainer"] p,
+:root[data-theme="dark"] [data-testid="stCaptionContainer"] { color:#D6DFEA; }
 </style>
 """
 
